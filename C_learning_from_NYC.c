@@ -694,79 +694,478 @@
 //	return 0;
 //}
 
-#include<stdio.h>
-int main()
-{
-    int n;
+//#include<stdio.h>
+//int main()
+//{
+//    int n;
+//
+//    printf("Enter number of terms: ");
+//    scanf("%d", &n);
+//    int a = 0, b = 1, c, i;
+//
+//    for(i = 1; i <= n; i++)
+//    {
+//        printf("%d ", a);
+//
+//        c = a + b;
+//        a = b;
+//        b = c;
+//    }
+//}
+// 
+ 
+ 
 
-    printf("Enter number of terms: ");
-    scanf("%d", &n);
-    int a = 0, b = 1, c, i;
+//#include <stdio.h>
+//
+//int main()
+//{
+//    int a = 10, b = 5;
+//    char op ;
+//    printf("enter an operator(+,-,*)");
+//    scanf("%c",&op);
+//
+//    switch(op)
+//    {
+//        case '+':
+//            printf("%d", a + b);
+//            break;
+//
+//        case '-':
+//            printf("%d", a - b);
+//            break;
+//
+//        case '*':
+//            printf("%d", a * b);
+//            break;
+//
+//        default:
+//            printf("Invalid operator");
+//    }
+//
+//    return 0;
+//}
+ 
 
-    for(i = 1; i <= n; i++)
-    {
-        printf("%d ", a);
 
-        c = a + b;
-        a = b;
-        b = c;
-    }
-}
+//#include<stdio.h>
+//int main()
+//{
+//	int i;
+//	for(i=1;i<5;i++){
+//		printf("%d",i);
+//	}
+//	return 0;
+// } 
+
+//#include<stdio.h>
+//int main()
+//{
+//	int i = 1;
+//	while(i<5)
+//	{
+//		printf("%d ",i);
+//		i++;
+//	}
+//	return 0;
+//}
+
+ 
+//#include<stdio.h>
+//int main()
+//{
+//	int i = 1;
+//	do
+//	{
+//		printf("%d",i);
+//		i++;
+//	}
+//	while(i<5);
+//	ret
+ 
+//#include<stdio.h>
+//int main()
+//{
+//	int n =5,i,j;
+//// outer-no. of rows
+//    for(i=1;i<=n;i++){
+////  inner loop is for column
+//    	for(j=1;j<=n;j++){
+//    		printf("* ");
+//		}
+//		printf("\n");
+//	}
+//		return 0;
+//}
+
+ 
+//#include<stdio.h>
+////function declartion
+//int sum(int a,int b);
+//void printHello();
+//int main(){
+////function call
+//    printf("sum=%d\n",sum(5,2));
+//    printHello();
+//    return 0;
+//}
+////function implementation
+//int sum(int a, int b){
+//	return a+b;
+//}	
+//int i=1;
+//void printHello(){
+//	for(i=1;i<=5;i++){
+//		printf("hello\n");
+//	} 
+//}
+ 
+ 
+ 
+ 
+//#include<stdio.h>
+//void check(int);
+//int main()
+//{
+//	int num;
+//	printf("enter a number:");
+//	scanf("%d",&num);
+//	check(num);
+//	return 0;
+//	
+//}
+//void check(int n)
+//{
+//	if(n%2==0)
+//	printf("even number");
+//	else
+//	printf("odd number:");
+//}
+
+ 
+//#include<stdio.h>
+//void greet(void);
+//int main()
+//{
+//	greet();
+//	return 0;
+//}
+//void greet(void)
+//{
+//	printf("welcome in programming of c");
+//}
+// 
+ 
+//#include<stdio.h> 
+//int factorial(int);
+//int main()
+//{
+//	int num;
+//	printf("enter a number");
+//	scanf("%d",&num);
+//	printf("%d",factorial(num));
+//	return 0;
+//	
+//}
+//int factorial(int n)
+//{
+//    if(n == 1)       // Base case
+//        return 1;
+//
+//    else             // Recursive case
+//        return n * factorial(n - 1);
+//}
+ 
+ 
+//#include<stdio.h>
+//int fibonacci(int);
+//int main()
+//{
+//	int n,i;
+//	printf("enter n. of terms");
+//	scanf("%d",&n);
+//	printf("fibonacci ");
+//	for(i=0;i<n;i++)
+//	{
+//		printf("%d ",fibonacci(i));
+//	}
+//	return 0;
+//}
+//int fibonacci(int n){
+//
+//if(n==0)
+//return 0;
+//else if(n==1)
+//return 1;
+//else
+//return fibonacci(n-1)+fibonacci(n-2);
+//}
+ 
+ 
+ 
+//#include<stdio.h> 
+//int power(int,int);
+//int main()
+//{
+//	int base,exponent;
+//	printf("enter base and exponent: ");
+//	scanf("%d %d",&base,&exponent);
+//	printf("result=%d",power(base,exponent));
+//	return 0;	
+//}
+//int power(int a, int n)
+//{
+//	if(n==0)
+//	return 1;
+//	else
+//	return a*power(a,n-1);
+//}
+ 
+ 
+//#include<stdio.h>
+//int main()
+//{
+//	int a[5] = {10,20,30,40,50};
+//	int i;
+//	for(i=0;i<5;i++)
+//	{
+//		printf("%d ",a[i]); 
+//		
+//	}
+//	return 0;
+//}
+ 
+ 
+//#include<stdio.h>
+//int main()
+//{
+//	int a[5],i;
+//	printf("enter 5 elements: ");
+//	for(i=0;i<5;i++)
+//	{
+//		scanf("%d",&a[i]);
+//	}
+//	printf("array elements are:\n");
+//	for(i=0;i<5;i++)
+//	{
+//		printf("%d ",a[i]);
+//	}
+//	return 0;
+//}
+ 
+ 
+//#include<stdio.h>
+//int main()
+//{
+//	int a[5],i,sum=0;
+//	printf("enter 5 no.: ");
+//	for(i=0;i<5;i++)
+//	{
+//		scanf("%d",&a[i]);
+//	}
+//	for(i=0;i<5;i++)
+//	{
+//		sum=sum+a[i];
+//	}
+//	printf("%d",sum);
+//	return 0;
+//}
+ 
+ 
+ 
+//#include<stdio.h>
+//int main()
+//{
+//	int a[5],i,max;
+//	printf("enter elements of array: ");
+//	for(i=0;i<5;i++)
+//	{
+//		scanf("%d",&a[i]);
+//	}
+//	max = a[0];
+//	for(i=1;i<5;i++)
+//	{
+//		if (a[i]>max)
+//		{
+//			max = a[i];
+//		}
+//		
+//	}
+//	printf("maximum element = %d",max);
+//	return 0;
+//}
+ 
+ 
+
+//#include<stdio.h>
+//int main()
+//{
+//	int a[5],i,sum;
+//	float avg;
+//	printf("eneter elements: ");
+//	for(i=0;i<5;i++)
+//	{
+//		scanf("%d",&a[i]);
+//	}
+//	sum=0;
+//	for(i=0;i<5;i++)
+//	{
+//		sum=sum+a[i];
+//	}
+//	avg=(float)sum/5;
+//	printf("sum =%d\n",sum);
+//	printf("avg =%f",avg);
+//	return 0;
+//}
+ 
+
+
+
+//#include<stdio.h>
+//#include<string.h>
+//int main()
+//{
+//	char name[]="ali";
+//	printf("length = %d",strlen(name));
+//	return 0;
+// } 
+ 
+ 
+
+//#include<stdio.h>
+//#include<string.h>
+//int main()
+//{
+//	char a[20] = "alihasan";
+//	char b[20];
+//	strcpy(b,a);
+//	printf("copied string = %s",b);
+//	return 0;
+//}
+
+
+
+//#include<stdio.h>
+//#include<string.h>
+//int main()
+//{
+//	char a[20]="hello";
+//	char b[]=" ali hasan";
+//	strcat(a,b);
+//	printf("%s",a);
+//	return 0;
+//}
  
  
  
 
+//#include<stdio.h>
+//#include<string.h>
+//int main()
+//{
+//	char a[]="hello";
+//	char b[]="hello";
+//	if(strcmp(a,b)==0)
+//	printf("string are equal");
+//	else
+//	printf("string are different");
+//	return 0;
+//}
+ 
+ 
+//#include<stdio.h>
+//#include<string.h>
+//int main()
+//{
+//	char str1[100],str2[100],copy[100];
+//	printf("enter first string: ");
+//	scanf("%99s",str1);
+//	printf("enter second string: ");
+//	scanf("%99s",str2);
+//	printf("length of first string: = %zu\n",strlen(str1));
+//	printf("length of second string: = %zu\n",strlen(str2));
+//	strcpy(copy,str1);
+//	printf("copied string = %s\n",copy);
+//	strcat(str1,str2);
+//	printf("concatenated string = %s",str1);
+//	return 0;
+//}
+ 
+
+//#include<stdio.h>
+//#include<string.h>
+//int main()
+//{
+//	char str[100];
+//	int i;
+//	int upper=0,lower=0;
+//	int digit=0,special=0;
+//	printf("enter a string");
+//	fgets(str,sizeof(str),stdin);
+//	for(i=0;str[i]!='\0';i++)
+//	{
+//		if(str[i]>='A'&& str[i]<'Z')
+//		upper++;
+//		else if(str[i]>='a' && str[i]<='z')
+//		lower++;
+//		else if(str[i]>='0' && str[i]<='9')
+//		digit++;
+//		else if(str[i]!='\n')
+//		special++;
+//	}
+//	printf("Uppercase = %d\n", upper);
+//    printf("Lowercase = %d\n", lower);
+//    printf("Digits = %d\n", digit);
+//    printf("Special characters = %d\n", special);
+//    return 0;
+//}
  
  
  
  
+//#include<stdio.h>
+//void swap(int *,int *);
+//int main()
+//{
+//	int a,b;
+//	printf("enter 2 number: ");
+//	scanf("%d %d",&a,&b);
+//	printf("before swapping a=%d,b=%d\n",a,b);
+//	swap(&a,&b);
+//	printf("after swapping: a=%d,b=%d",a,b);
+//	return 0;
+//}
+//void swap(int *x,int *y)
+//{
+//	int temp;
+//	temp = *x;
+//	*x = *y;
+//	*y = temp;
+//}
  
  
  
  
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
+//#include<stdio.h>
+//int main()
+//{
+//	int a,r,i,n;
+//	int term,sum=0;
+//	printf("enter first term: ");
+//	scanf("%d",&a);
+//	printf("enter common ratio: ");
+//	scanf("%d",&r);
+//	printf("enter no. of term: ");
+//	scanf("%d",&n);
+//	term=a;
+//	for(i=1;i<=n;i++)
+//	{
+//		sum+=term;
+//		term*=r;
+//	}
+//	printf("sum of gp series =%d",sum);
+//	return 0;
+//}
  
  
  
